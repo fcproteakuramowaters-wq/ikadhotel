@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-REMOVED'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['ikadhotel.onrender.com', 'localhost', '127.0.0.1']
 
 # Logging Configuration
 LOGGING = {
