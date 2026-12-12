@@ -1,3 +1,4 @@
+import os
 """
 Django settings for ikadhotel project.
 
@@ -55,7 +56,7 @@ EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_PORT = 465
 EMAIL_USE_SSL = True
 EMAIL_HOST_USER = 'fatukasikayode2013@gmail.com'
-EMAIL_HOST_PASSWORD = 'REMOVED-ROTATED-SECRET'
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
 DEFAULT_FROM_EMAIL = 'IKAD Hotel <fatukasikayode2013@gmail.com>'
 SERVER_EMAIL = 'fatukasikayode2013@gmail.com'
 EMAIL_TIMEOUT = 30
